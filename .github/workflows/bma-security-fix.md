@@ -28,7 +28,7 @@ permissions:
   copilot-requests: write  # in-Actions engine inference, org-billed, no PAT
 
 imports:
-  - egym/egym-ai-toolkit/.github/workflows/shared/bma-security-fix.md@de0436c6565f4ebfadc9982ff006e30c87ebbe31
+  - egym/egym-ai-toolkit/.github/workflows/shared/bma-security-fix.md@98b12f50831f2a935b1008f9a086edce7956bcc4
 
 # The shared prompt is a RUNTIME import, and gh-aw validates its expressions
 # against a safe list that excludes `github.event.issue.pull_request`, so the
